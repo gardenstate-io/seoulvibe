@@ -1,0 +1,24 @@
+"use client";
+
+import { Bookmark } from "lucide-react";
+import { useSaved } from "@/lib/hooks/useSaved";
+import { cn } from "@/lib/cn";
+
+export default function SaveButton({ id, type }: { id: string; type: "place" | "event" }) {
+  const { isSaved, toggle } = useSaved();
+  const saved = isSaved(id);
+  return (
+    <button
+      onClick={() => toggle(id, type)}
+      className={cn(
+        "flex flex-col items-center gap-1 rounded-xl border py-3",
+        saved
+          ? "border-[var(--color-vibe)] bg-[var(--color-vibe-tint)] text-[var(--color-vibe-deep)]"
+          : "border-[var(--color-line)]"
+      )}
+    >
+      <Bookmark size={16} fill={saved ? "currentColor" : "none"} />
+      <span className="text-[11px]">{saved ? "Saved" : "Save"}</span>
+    </button>
+  );
+}

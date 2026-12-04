@@ -22,7 +22,7 @@ export default function SavedPage() {
       <header className="px-5">
         <h1 className="font-[var(--font-display)] text-3xl italic">Saved</h1>
         <p className="mt-1 text-sm text-[var(--color-ink-faint)]">
-          Saved locally on this device — sign in later to sync across devices.
+          Saved on this device only. Sign in later to sync across devices.
         </p>
       </header>
 
@@ -45,7 +45,15 @@ export default function SavedPage() {
         <p className="px-5 text-xs font-semibold uppercase tracking-wider text-[var(--color-ink-faint)]">
           Places &amp; events
         </p>
-        <DiscoverGrid items={items} />
+        <DiscoverGrid
+          items={items}
+          empty={
+            <div className="flex flex-col items-center gap-3 px-5 py-16 text-center">
+              <p className="text-sm text-[var(--color-ink-soft)]">Nothing saved yet. Tap Save on any place or event and it will wait for you here.</p>
+              <Link href="/explore" className="rounded-full bg-[var(--color-ink)] px-5 py-2.5 text-sm text-[var(--color-paper)]">Explore places and events</Link>
+            </div>
+          }
+        />
       </section>
     </main>
   );

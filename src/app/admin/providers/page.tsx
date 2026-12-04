@@ -33,7 +33,7 @@ export default function AdminProvidersPage() {
       <h1 className="font-[var(--font-display)] text-2xl">Provider status</h1>
       <p className="mt-1 text-sm text-[var(--color-ink-faint)]">
         SeoulVibe runs beautifully on seeded DEMO_DATA until these are configured.
-        Adding credentials switches provider adapters over automatically — no code
+        Adding credentials switches provider adapters over automatically, no code
         changes required.
       </p>
 
@@ -47,7 +47,7 @@ export default function AdminProvidersPage() {
 
       <div className="mt-8 rounded-2xl border border-[var(--color-line)] bg-white/60 p-4 text-sm text-[var(--color-ink-soft)]">
         Sync jobs, admin moderation (feature/hide/merge/edit tags) and API error
-        logs attach to this page once a database connection is configured — the
+        logs attach to this page once a database connection is configured, the
         schema for SyncJob, DataSource and Interaction already exists in
         <code className="mx-1 rounded bg-black/5 px-1">lib/db/schema.ts</code>.
       </div>

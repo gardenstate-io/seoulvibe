@@ -4,12 +4,15 @@ import { getCrowdSnapshot, allNeighborhoods, temporalBadge } from "@/lib/store";
 import { CrowdBadge } from "./CrowdBadge";
 import { formatWon } from "@/lib/format";
 
-export default function DiscoverGrid({ items, now = new Date() }: { items: DiscoverItem[]; now?: Date }) {
+export default function DiscoverGrid({ items, now = new Date(), empty }: { items: DiscoverItem[]; now?: Date; empty?: React.ReactNode }) {
   if (items.length === 0) {
     return (
-      <p className="px-5 py-16 text-center text-sm text-[var(--color-ink-faint)]">
-        Nothing matches this filter yet in the demo catalogue.
-      </p>
+      empty ?? (
+        <div className="flex flex-col items-center gap-3 px-5 py-16 text-center">
+          <p className="text-sm text-[var(--color-ink-faint)]">Nothing here yet in the demo catalogue.</p>
+          <Link href="/explore" className="rounded-full bg-[var(--color-ink)] px-5 py-2.5 text-sm text-[var(--color-paper)]">See everything on today</Link>
+        </div>
+      )
     );
   }
   return (
@@ -39,7 +42,7 @@ export default function DiscoverGrid({ items, now = new Date() }: { items: Disco
               {item.category}
             </div>
             <div className="min-w-0 flex-1">
-              <p className="truncate font-[var(--font-display)] text-[15px]">{title}</p>
+              <p className="font-[var(--font-display)] text-[15px] leading-snug [overflow-wrap:anywhere]">{title}</p>
               <p className="text-xs text-[var(--color-ink-faint)]">
                 {neighborhood?.nameEn}
                 {badge ? ` · ${badge}` : ""}

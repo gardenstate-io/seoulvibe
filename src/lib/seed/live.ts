@@ -53,7 +53,7 @@ export function getCrowdSnapshot(neighborhoodId: string, at: Date = new Date()):
     estimatedMax: 900 + levelIdx * 1400,
     message: messages[level].en,
     trend,
-    peakWindow: "6:30–8:30 PM",
+    peakWindow: "6:30 to 8:30 PM",
     quietWindow: "After 9:15 PM",
     forecast,
     isDemo: true,

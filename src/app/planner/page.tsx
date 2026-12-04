@@ -220,10 +220,10 @@ function PlanResult({
       <div className="flex min-h-dvh flex-col items-center justify-center gap-4 px-8 text-center">
         <p className="font-[var(--font-display)] text-2xl italic">Nothing quite fits yet</p>
         <p className="text-sm text-[var(--color-ink-soft)]">
-          Try a longer duration or a wider travel radius — the demo catalogue is small.
+          Try a longer duration or a wider travel radius. The demo catalogue is small.
         </p>
         <button onClick={onRestart} className="rounded-full bg-[var(--color-ink)] px-6 py-3 text-[var(--color-paper)]">
-          Start over
+          Start a new plan
         </button>
       </div>
     );
@@ -235,7 +235,7 @@ function PlanResult({
   return (
     <div className="min-h-dvh bg-[var(--color-paper)] px-5 pb-32 pt-8 animate-fade">
       <div className="flex items-center justify-between">
-        <button onClick={() => router.push("/")} className="p-2 -ml-2">
+        <button onClick={() => router.push("/")} className="p-2 -ml-2" aria-label="Close the plan and go home">
           <X size={20} />
         </button>
       </div>

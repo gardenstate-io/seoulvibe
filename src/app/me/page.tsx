@@ -12,7 +12,7 @@ export default function MePage() {
       <header className="px-5">
         <h1 className="font-[var(--font-display)] text-3xl italic">You&apos;re browsing as a guest</h1>
         <p className="mt-1 text-sm text-[var(--color-ink-faint)]">
-          Guest browsing is fully supported — sign in only if you want your saves and preferences to sync across devices.
+          Guest browsing is fully supported. Sign in only if you want your saves and preferences to sync across devices.
         </p>
         <button className="mt-4 rounded-full bg-[var(--color-ink)] px-5 py-2.5 text-sm font-medium text-[var(--color-paper)]">
           Sign in / Create account

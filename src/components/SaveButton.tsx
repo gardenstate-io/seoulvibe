@@ -9,7 +9,9 @@ export default function SaveButton({ id, type }: { id: string; type: "place" | "
   const saved = isSaved(id);
   return (
     <button
+      type="button"
       onClick={() => toggle(id, type)}
+      aria-pressed={saved}
       className={cn(
         "flex flex-col items-center gap-1 rounded-xl border py-3",
         saved
@@ -18,7 +20,7 @@ export default function SaveButton({ id, type }: { id: string; type: "place" | "
       )}
     >
       <Bookmark size={16} fill={saved ? "currentColor" : "none"} />
-      <span className="text-[11px]">{saved ? "Saved" : "Save"}</span>
+      <span className="text-[11px]" aria-live="polite">{saved ? "Saved to your list" : "Save"}</span>
     </button>
   );
 }

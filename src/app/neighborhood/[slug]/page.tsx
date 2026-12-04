@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const n = getNeighborhoodBySlug(slug);
   if (!n) return {};
   return {
-    title: `${n.nameEn} right now — SeoulVibe`,
+    title: `${n.nameEn} right now · SeoulVibe`,
     description: n.descriptionEn,
   };
 }

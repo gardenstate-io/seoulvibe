@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const e = getEventBySlug(slug);
   if (!e) return {};
-  return { title: `${e.titleEn} — SeoulVibe`, description: e.descriptionEn };
+  return { title: `${e.titleEn} · SeoulVibe`, description: e.descriptionEn };
 }
 
 export default async function EventPage({ params }: { params: Promise<{ slug: string }> }) {

@@ -12,9 +12,9 @@ import "./globals.css";
 import BottomNav from "@/components/BottomNav";
 
 export const metadata: Metadata = {
-  title: "SeoulVibe — Seoul, right now.",
+  title: "SeoulVibe · Seoul, right now.",
   description:
-    "Discover what to do, where to go, and what is happening around you in Seoul — based on location, time, mood, budget, weather, crowd levels and live city data.",
+    "Discover what to do, where to go, and what is happening around you in Seoul, based on location, time, mood, budget, weather, crowd levels and live city data.",
   manifest: "/manifest.json",
   appleWebApp: {
     capable: true,

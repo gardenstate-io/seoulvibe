@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const p = getPlaceBySlug(slug);
   if (!p) return {};
-  return { title: `${p.nameEn} — SeoulVibe`, description: p.descriptionEn };
+  return { title: `${p.nameEn} · SeoulVibe`, description: p.descriptionEn };
 }
 
 export default async function PlacePage({ params }: { params: Promise<{ slug: string }> }) {
@@ -51,7 +51,7 @@ export default async function PlacePage({ params }: { params: Promise<{ slug: st
           </span>
           {place.openingHours && (
             <span className="text-[var(--color-ink-faint)]">
-              {place.openingHours.open}–{place.openingHours.close}
+              {place.openingHours.open} to {place.openingHours.close}
             </span>
           )}
         </div>

@@ -45,7 +45,7 @@ export default function MapPage() {
       <div className="absolute left-0 right-0 top-0 z-10 p-5">
         <p className="font-[var(--font-display)] text-2xl italic">Seoul, mapped</p>
         <p className="text-xs text-[var(--color-ink-faint)]">
-          Development map fallback — connect NEXT_PUBLIC_KAKAO_MAP_KEY for the live Kakao map.
+          Development map fallback. Connect NEXT_PUBLIC_KAKAO_MAP_KEY for the live Kakao map.
         </p>
         <div className="no-scrollbar mt-3 flex gap-2 overflow-x-auto">
           {LAYERS.map((layer) => (
